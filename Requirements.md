@@ -7,4 +7,5 @@
 6. The polls are automatically having starting and ending date.  
 7. After the ending date a user can look for the result of the polls.
    - The most voted choice in polls.  
+   - The total amount of each choices in polls.
    
