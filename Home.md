@@ -1,4 +1,4 @@
-
+# KU Polls
 
 The Project documentation for ku-polls web application.
 
@@ -6,4 +6,5 @@ The Project documentation for ku-polls web application.
 
 * [Requirements](https://github.com/oMojiko/ku-polls/wiki/Requirements)
 
+* [Iteration1 Plan]
 
