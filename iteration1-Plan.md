@@ -1,3 +1,3 @@
 ## Goal
 
-The goal of this iteration is to make a user can create a polls for a question and respond to the other user polls. After the users submit their polls, the system will responded back by recorded a choice that users choose.
+This version aims to enable users to post polls for questions and comment to those posted by other users. The system will reply by recording a user's choice after the user submits their poll.
