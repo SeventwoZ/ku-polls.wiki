@@ -1,7 +1,7 @@
 Welcome to the Project documentation for ku-polls web application.
 
-* [Vision Statement]
+*[Vision Statement]
 
-* [Requirement]
+*[Requirement]
 
-* [Iteration 1 plan]
+*[Iteration 1 plan]
