@@ -6,9 +6,10 @@ This version aims to enable users to post polls for questions and comment to tho
 
 ## Features
 
+----
 
+## Milestone, at least one
 
-##Milestone, at least one
+----
 
-
-##Acceptance Criteria - how to evaluate the result?
+## Acceptance Criteria - how to evaluate the result?
