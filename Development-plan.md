@@ -25,7 +25,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |    | Provide instructions for installing and running application. |
 |    | Provide sample data for polls, and instructions how to import it.     |
 
-## Milestones
+### Milestones
 
 | Iteration  | Milestone |
 | :-------------: | :------------- |
