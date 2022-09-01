@@ -1,4 +1,6 @@
-Welcome to the Project documentation for ku-polls web application.
+** KU polls
+
+The Project documentation for ku-polls web application.
 
 * [Vision Statement](https://github.com/oMojiko/ku-polls/wiki/Vision-Statement)
 
