@@ -1,4 +1,4 @@
-** KU polls
+
 
 The Project documentation for ku-polls web application.
 
