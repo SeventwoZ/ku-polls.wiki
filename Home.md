@@ -6,7 +6,9 @@ The Project documentation for ku-polls web application.
 
 * [Requirements](https://github.com/oMojiko/ku-polls/wiki/Requirements)
 
+* [Development Plan](https://github.com/oMojiko/ku-polls/wiki/Development%20Plan)
+
 * [Iteration1 Plan](https://github.com/oMojiko/ku-polls/wiki/iteration-1-Plan)
 
-* [Development Plan](https://github.com/oMojiko/ku-polls/wiki/Development%20Plan)
+
 
