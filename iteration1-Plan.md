@@ -1,6 +1,6 @@
 ## Goal
 
-This version aims to enable users to post polls for questions and comment to those posted by other users. The system will reply by recording a user's choice after the user submits their poll.
+This version aims to enable users to post polls for questions and comment to those posted by other users. The system will reply by recording a user's choice after the user submits their poll and immediately restart the polls question.
 
 ----
 
