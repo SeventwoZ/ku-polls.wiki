@@ -6,6 +6,8 @@ This version aims to enable users to post polls for questions and comment to tho
 
 ## Features
 
+1.Showing a display with a list of the polls question.
+
 ----
 
 ## Milestone, at least one
