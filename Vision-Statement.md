@@ -20,6 +20,6 @@ A question is not visible to web visiters before the opening date, and voting or
 # Alternative Solutions
 There are other free web-based applications for conducting polls and surveys. Two such products are:
 
-Google Forms - can have several types of questions including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization.
+* Google Forms - can have several types of questions including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization.
 
-Survey Monkey - (students should write their own summary of this)
+* Survey Monkey - (students should write their own summary of this)
