@@ -8,7 +8,7 @@ The Project documentation for ku-polls web application.
 
 * [Development Plan](https://github.com/oMojiko/ku-polls/wiki/Development%20Plan)
 
-* [Iteration1 Plan](https://github.com/oMojiko/ku-polls/wiki/iteration-1-Plan)
+* [Iteration 1 Plan](https://github.com/oMojiko/ku-polls/wiki/iteration-1-Plan)
 
-* [Iteration2 Plan]()
+* [Iteration 2 Plan]()
 
