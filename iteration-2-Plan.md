@@ -15,7 +15,7 @@
 # Milestone
 * The ending dates of each polls were enforced and the polls close after that date.
 * Administrators can adjust and edits polls choices, change ending dates.
-* Complete the ```Iteration 2 ``` branch to deployable applications.
+* Complete the ```Iteration 2``` branch to deployable applications.
 
 # Acceptance Criteria
 
