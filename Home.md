@@ -1,4 +1,4 @@
-# KU Polls
+# KU Polls project wiki
 
 The Project documentation for ku-polls web application.
 
