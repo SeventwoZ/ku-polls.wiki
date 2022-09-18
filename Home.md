@@ -14,3 +14,5 @@ The Project documentation for ku-polls web application.
 
 * [Iteration 2 Plan](https://github.com/oMojiko/ku-polls/wiki/iteration-2-Plan)
 
+* [Iteration 3 Plan](https://github.com/oMojiko/ku-polls/wiki/iteration-3-Plan)
+
