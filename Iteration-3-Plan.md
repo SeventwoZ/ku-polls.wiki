@@ -1,7 +1,7 @@
 ## Goal
 
 * Add an user authentication feature.
-* 1 authorized sser can vote only 1 time.
+* 1 authorized user can vote only 1 time.
 
 ## Features
 1. Add a login and logout features.
@@ -28,4 +28,15 @@
 4. Implement all task in `iteration3` and merge into main branch.
 
 ## Restrospective
-- To be added
+### What did I improve
+* Implementing a 1 by 1 polls and modify that only authenticated user can vote a choice on a polls.
+* Add a login/logout system and add a signup option.
+### What did I struggled with
+* The unittest is failed and return an Assertion error.
+* The HTML is kind of messy and looks weird because I'm not good with it.
+### What did I learn
+* I learn a lot of how to implement each user can only use 1 vote on each question on polls and how to implement an authentication system.
+### What to Improve
+* Relearning about Django models
+* Adjusting and styling CSS and HTML style
+
