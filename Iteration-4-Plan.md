@@ -14,7 +14,7 @@
 
 ## Task
 
-All tasks were completed on the task board for iteration 4
+All tasks were completed on the [task board for iteration 4](https://github.com/users/oMojiko/projects/3/views/6?filterQuery=iteration%3A"Iteration+4"&layout=board)
 
 ## Acceptance Criteria
 1. Application can be logged in and logged out.
